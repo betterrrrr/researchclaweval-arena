@@ -1,9 +1,15 @@
 # researchclaweval-arena (legacy redirect)
 
 This repository only exists so the pre-rename GitHub Pages address keeps
-working. The project was renamed to
-[`autoresearch-arena`](https://github.com/betterrrrr/autoresearch-arena); its
-site now lives at:
+working. **It does not contain the benchmark.** The project was renamed to
+[`autoresearch-arena`](https://github.com/betterrrrr/autoresearch-arena); clone
+that repository instead:
+
+```bash
+git clone https://github.com/betterrrrr/autoresearch-arena.git
+```
+
+The site now lives at:
 
 - https://betterrrrr.github.io/autoresearch-arena/
 - Canonical: https://agentos-openlab.github.io/autoresearch-arena/
